@@ -111,3 +111,5 @@ ehthumbs.db
 
 
 .playwright-mcp/
+.wrangler/
+!assets/sfx/*.ogg
