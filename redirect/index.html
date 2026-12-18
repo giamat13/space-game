@@ -1,0 +1,6 @@
+<!DOCTYPE html><html><head><meta charset="UTF-8"><meta http-equiv="refresh" content="1;url=https://spacegame.giamat13.com/">
+<title>Space Game</title><script>
+var o={};try{for(var i=0;i<localStorage.length;i++){var k=localStorage.key(i);if(k.indexOf('gameReplay_v1_')!==0)o[k]=localStorage.getItem(k);}}catch(e){}
+var h=JSON.stringify(o);if(h.length>60000)h='{}';
+location.replace('https://spacegame.giamat13.com'+location.pathname.replace(/^\/space-game/,'')+location.search+(h==='{}'?location.hash:'#migrate='+encodeURIComponent(h)));
+</script></head><body><a href="https://spacegame.giamat13.com/">spacegame.giamat13.com</a></body></html>

@@ -1,0 +1,25 @@
+name: Pages redirect
+on:
+  push:
+    branches: [main]
+permissions:
+  pages: write
+  id-token: write
+  contents: read
+jobs:
+  deploy:
+    runs-on: ubuntu-latest
+    environment:
+      name: github-pages
+      url: ${{ steps.d.outputs.page_url }}
+    steps:
+      - uses: actions/checkout@v4
+      - name: Stage redirect (keep test/ preview)
+        run: |
+          mkdir out && cp redirect/* out/
+          [ -d test ] && cp -R test out/test || true
+      - uses: actions/configure-pages@v5
+      - uses: actions/upload-pages-artifact@v3
+        with: { path: out }
+      - id: d
+        uses: actions/deploy-pages@v4

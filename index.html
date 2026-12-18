@@ -12,6 +12,27 @@
 
       gtag('config', 'G-KDX7TXWLFL');
     </script>
+    <script>
+      // Click tracking: one GA event per button/link press, labelled by id or visible text.
+      document.addEventListener('click', function (e) {
+        var el = e.target.closest && e.target.closest('button, a, [onclick], [data-i18n], .btn');
+        if (!el) return;
+        var label = el.id || el.getAttribute('data-i18n') || (el.textContent || '').trim().slice(0, 40) || el.tagName;
+        gtag('event', 'ui_click', { label: label, tag: el.tagName.toLowerCase() });
+      }, true);
+      // One-time import of local data sent from the old github.io address (#migrate=<json>).
+      (function () {
+        var m = /^#migrate=(.+)$/.exec(location.hash);
+        if (!m) return;
+        try {
+          if (localStorage.length === 0) {
+            var d = JSON.parse(decodeURIComponent(m[1]));
+            Object.keys(d).forEach(function (k) { localStorage.setItem(k, d[k]); });
+          }
+        } catch (err) {}
+        history.replaceState(null, '', location.pathname + location.search);
+      })();
+    </script>
     <title>מגיני החלל | Space Game</title>
     <link href="https://fonts.googleapis.com/css2?family=Orbitron:wght@400;700;900&family=Heebo:wght@400;500;700&display=swap" rel="stylesheet">
     <link rel="stylesheet" href="css/styles.css">
