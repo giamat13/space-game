@@ -174,3 +174,12 @@ button:active { transform: translateY(1px) scale(0.97); }
 @media (prefers-reduced-motion: reduce) {
   .wr-rays, .wr-confetti i, .wr-ship, .wr-globe, .wr-title { animation: none !important; }
 }
+
+/* ---------- similar games ---------- */
+#more-games { width: 100%; max-width: 340px; margin: 16px auto 0; flex-shrink: 0; text-align: center; }
+#more-games h3 { margin: 0 0 8px; font-family: var(--font-display); font-size: 0.8rem; letter-spacing: 1px; color: var(--primary); text-shadow: 0 0 10px rgba(47, 230, 255, 0.6); }
+.more-row { display: grid; grid-template-columns: repeat(3, 1fr); gap: 8px; }
+.more-card { display: flex; flex-direction: column; gap: 5px; min-width: 0; padding: 5px; text-decoration: none; color: #fff; font-size: 0.68rem; line-height: 1.25; background: var(--glass); border: 1px solid var(--line); border-radius: 12px; box-shadow: var(--edge), 0 8px 20px rgba(0, 0, 0, 0.4); transition: transform 0.18s, border-color 0.2s, box-shadow 0.2s; }
+.more-card:hover, .more-card:focus-visible { transform: translateY(-4px); border-color: var(--line-strong); box-shadow: var(--edge), 0 0 22px rgba(47, 230, 255, 0.35); }
+.more-card img { width: 100%; aspect-ratio: 8 / 5; object-fit: cover; border-radius: 8px; }
+.more-card span { overflow: hidden; white-space: nowrap; text-overflow: ellipsis; }

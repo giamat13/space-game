@@ -274,6 +274,7 @@ const STRINGS = {
     // ---- UI rework: previously hard-coded strings ----
     historyBtn: { he: '📊 ההיסטוריה שלי', en: '📊 My History', ar: '📊 سجلي', ru: '📊 Моя история', fr: '📊 Mon historique', es: '📊 Mi historial' },
     shopBtn: { he: '🛍️ חנות שדרוגים', en: '🛍️ Upgrade Shop', ar: '🛍️ متجر الترقيات', ru: '🛍️ Магазин улучшений', fr: '🛍️ Boutique d\'améliorations', es: '🛍️ Tienda de mejoras' },
+    moreGames: { he: 'משחקים דומים', en: 'Similar games', ar: 'ألعاب مشابهة', ru: 'Похожие игры', fr: 'Jeux similaires', es: 'Juegos similares' },
     pausedTitle: { he: '⏸ מושהה', en: '⏸ Paused', ar: '⏸ متوقف', ru: '⏸ Пауза', fr: '⏸ Pause', es: '⏸ Pausa' },
     resumeBtn: { he: '▶ המשך', en: '▶ Resume', ar: '▶ متابعة', ru: '▶ Продолжить', fr: '▶ Reprendre', es: '▶ Continuar' },
     coinsLabel: { he: '💰 מטבעות:', en: '💰 Coins:', ar: '💰 العملات:', ru: '💰 Монеты:', fr: '💰 Pièces :', es: '💰 Monedas:' },
